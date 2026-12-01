@@ -176,7 +176,7 @@
         "@typescript-eslint/parser": "^6.2.0",
         "@vscode/vsce": "^4.0.0",
         "eslint": "^8.45.0",
-        "prettier": "^3.8.1",
+        "prettier": "^3.10.1",
         "ts-loader": "^9.4.4",
         "typescript": "^5.1.6",
         "webpack": "^5.88.2",
